@@ -1,0 +1,43 @@
+POST http://localhost:8080/sayHello
+Content-Type: text/xml
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+   <soapenv:Header/>
+   <soapenv:Body>
+       <HelloRequest xmlns="http://learnwebservices.com/services/hello">
+          <Name>John Doe</Name>
+       </HelloRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
+###
+GET https://rnf4y801y6.execute-api.eu-central-1.amazonaws.com/DEV/services/hello
+
+###
+POST https://rnf4y801y6.execute-api.eu-central-1.amazonaws.com/DEV/services/hello
+Content-Type: text/xml
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <HelloRequest xmlns="http://learnwebservices.com/services/hello">
+            <Name>John Doe</Name>
+        </HelloRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
+
+###
+GET https://lambda.learnwebservices.com/services/hello
+
+###
+POST https://lambda.learnwebservices.com/services/hello
+Content-Type: text/xml
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <HelloRequest xmlns="http://learnwebservices.com/services/hello">
+            <Name>John Doe</Name>
+        </HelloRequest>
+    </soapenv:Body>
+</soapenv:Envelope>

@@ -1,0 +1,3 @@
+{
+  "body": "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\">\n\t\t\t\t<soapenv:Header/>\n\t\t\t\t<soapenv:Body>\n\t\t\t\t\t<HelloRequest xmlns=\"http://learnwebservices.com/services/hello\">\n\t\t\t\t\t\t<Name>John Doe</Name>\n\t\t\t\t\t</HelloRequest>\n\t\t\t\t</soapenv:Body>\n\t\t\t</soapenv:Envelope>"
+}
